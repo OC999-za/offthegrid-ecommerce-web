@@ -1,5 +1,7 @@
 # OffTheGrid — E-Commerce Website (Frontend)
 
+Youtube video presentation: [Presentation](https://youtu.be/rh1yDe9KVV8)
+
 An ASP.NET Web Forms storefront for **OffTheGrid**, an online shop for off-grid living
 products (solar, water purification, and home security). This repository is the
 customer- and admin-facing website; it talks to a separate WCF service for all data
